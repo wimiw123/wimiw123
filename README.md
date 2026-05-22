@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-👋 Thank you for your attention, I’m Weiming Wang (@your-github-username)
+👋 Thank you for your attention, I’m Weiming Wang 
 
 🎓 I'm an undergraduate student majoring in CS at Dalian University of Technology (DUT)
 
